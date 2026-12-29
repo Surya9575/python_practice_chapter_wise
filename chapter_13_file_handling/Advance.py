@@ -51,6 +51,69 @@
 
 
 
+# Write a program to check whether a given path is a file or directory.
+# import os
+
+# path="student.txt"
+# if os.path.isfile(path):
+#     print("Give path is file !")
+# elif os.path.isdir(path):
+#     print("give path is folder/directory !")
+# else:
+#     print("File Not Exist!")
+
+
+
+
+
+# Write a program to get the size of a file in bytes.
+# import os
+
+# path="student.txt"
+# if os.path.isfile(path):
+#     size=os.path.getsize(path)
+#     print("Size of file in bytes is:-",size)
+# else:
+#     print("File is not Exist!")
+
+
+
+
+
+# # Write a program to read a binary file using rb mode.
+# file=open("student.txt","rb")
+# data=file.read()
+# print(data)
+# file.close()
+
+
+
+
+
+# Write a program to write binary data using wb mode.
+# file=open("student.txt","wb")
+# file.write(b"I am learning wirte binary mode in file system!")
+# file.close()
+
+# file=open("student.txt","r")
+# print(file.read())
+
+
+
+
+
+# Write a program to copy an image from one location to another using binary file handling.
+# source = open("photo.jpg", "rb")
+# destination = open("copy.jpg", "wb")
+# data = source.read()
+# destination.write(data)
+# source.close()
+# destination.close()
+
+# print("Image copied successfully!")
+
+
+
 
 
 
